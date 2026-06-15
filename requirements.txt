@@ -1,0 +1,19 @@
+﻿# 核心依赖
+streamlit>=1.41,<1.52
+pandas>=2.0,<3
+plotly>=5.0,<6
+
+# LangChain 核心
+langchain-core>=1.2,<2
+langchain-community>=0.4,<1
+
+# LangChain 提供商（按需安装）
+langchain-openai>=1.1,<2
+langchain-groq>=1.1,<2
+langchain-deepseek>=1.0,<2
+langchain-moonshot>=0.1.0,<1
+langchain-qwq>=0.2.0,<1     # 阿里云通义千问，原 langchain-aliyun 替换为这个
+
+# 平台同步功能依赖
+httpx>=0.24.0
+pyperclip>=1.8.2

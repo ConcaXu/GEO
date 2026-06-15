@@ -1,0 +1,21 @@
+[theme]
+base="light"
+primaryColor="#2563EB"
+backgroundColor="#FFFFFF"
+secondaryBackgroundColor="#F7FAFC"
+textColor="#1A202C"
+
+[theme.sidebar]
+backgroundColor="#FFFFFF"
+secondaryBackgroundColor="#F9FAFB"
+widgetBackgroundColor="#FFFFFF"
+widgetBorderColor="#E5E7EB"
+skeletonBackgroundColor="#E5E7EB"
+borderColor="#E5E7EB"
+
+[server]
+headless = true
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
